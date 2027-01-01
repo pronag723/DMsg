@@ -4,11 +4,13 @@
 
 I want to be able to lose my wallet and still message a friend to say what happened. That is why DMsg gives each user a chat identity of their own. Connecting a wallet is optional. Replacing it has no effect on who can read messages or add a device.
 
-The other question behind DMsg is what a phone can promise when the person on the other end is offline. Two storage operators can promise to keep a message. Only a recipient's device can confirm it arrived.
+A phone can go offline before a message reaches it. DMsg distinguishes two
+events in the chat UI. Storage receipts tell the sender that two operators
+have copies. A receipt from the recipient's device confirms delivery.
 
-**Project status** — This repository describes a proposed protocol. The first milestone is a two-phone experiment with two independent storage operators. There is no working client or deployed network yet.
-
-[Walkthrough](#a-message-from-alex-to-sam) · [Architecture](#architecture) · [Identity](#identity-and-devices) · [Delivery](#delivery-rules) · [Protocol](#protocol-objects) · [Payments](#optional-payments) · [Privacy](#privacy-and-failure-modes) · [Prototype](#prototype-test-plan)
+**Status** This is a protocol draft. The first planned test uses two phones
+and two independent storage operators. There is no working client or deployed
+network yet.
 
 ## A message from Alex to Sam
 
